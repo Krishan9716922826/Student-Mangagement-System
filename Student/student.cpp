@@ -1,19 +1,23 @@
 #include "student.h"
 
 #include <iostream>
+#include <string>
 
-Student::Student(int id,std::string name,int age, std::string course){
+Student::Student(int id, const std::string& name,int age, const std::string& course){
     this -> id = id;
     this -> name = name;
     this -> age = age;
     this -> course = course;
 }
-void getId(){
-    
+int Student::getId() const{
+    return id;
 }
-// void Student::display(){
-//     std::cout<<"Id: "<<id << std::endl;
-//     std::cout<<"Name: "<<name << std::endl;
-//     std::cout<<"Age: "<<age << std::endl;
-//     std::cout<<"Course: "<<course << std::endl;
-// }
+std::string Student::getName() const{
+    return name;
+}
+int Student::getAge() const{
+    return age;
+}
+std::string Student::getCourse() const{
+    return course;
+}
